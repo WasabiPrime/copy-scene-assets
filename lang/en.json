@@ -1,0 +1,50 @@
+{
+  "CSA.contextMenu": "Copy assets…",
+
+  "CSA.dialog.title": "Copy Scene Assets",
+  "CSA.dialog.scenes": "Scenes",
+  "CSA.dialog.allScenes": "Select all",
+  "CSA.dialog.assetTypes": "Asset types",
+  "CSA.dialog.mode": "Mode",
+  "CSA.dialog.modeInplace": "Update the original scene's links",
+  "CSA.dialog.modeDuplicate": "Create a copy of the scene (leave original untouched)",
+  "CSA.dialog.target": "Target folder",
+  "CSA.dialog.targetPlaceholder": "Choose a destination folder…",
+  "CSA.dialog.browse": "Browse",
+  "CSA.dialog.run": "Copy",
+  "CSA.dialog.cancel": "Cancel",
+  "CSA.dialog.close": "Close",
+
+  "CSA.cat.background": "Background / foreground / fog",
+  "CSA.cat.thumb": "Thumbnail",
+  "CSA.cat.levels": "Levels (scene levels)",
+  "CSA.cat.tiles": "Tiles",
+  "CSA.cat.tokens": "Tokens",
+  "CSA.cat.drawings": "Drawings",
+  "CSA.cat.notes": "Notes",
+  "CSA.cat.sounds": "Ambient sounds",
+  "CSA.cat.templates": "Templates",
+  "CSA.cat.regions": "Regions",
+  "CSA.cat.other": "Other / misc",
+
+  "CSA.progress.copying": "Copying scene assets…",
+  "CSA.progress.applying": "Updating links…",
+  "CSA.progress.file": "Copying {i}/{total}: {name}",
+
+  "CSA.duplicateName": "{name} (copied assets)",
+
+  "CSA.report.title": "Copy Scene Assets — Report",
+  "CSA.report.summary": "Copied {copied}, reused {skipped}, failed {failed}.",
+  "CSA.report.scenes": "Scenes",
+  "CSA.report.links": "links updated",
+  "CSA.report.failures": "Could not copy",
+  "CSA.report.failuresHint": "These links were left unchanged (often external/cloud assets blocked by CORS, or missing files).",
+
+  "CSA.restore.none": "No backup found for this scene — nothing to restore.",
+  "CSA.restore.done": "Scene links restored to their previous values.",
+
+  "CSA.error.gmOnly": "Only a Gamemaster can copy scene assets.",
+  "CSA.error.noScenes": "Select at least one scene.",
+  "CSA.error.noCategories": "Select at least one asset type.",
+  "CSA.error.noTarget": "Choose a target folder."
+}

@@ -1,0 +1,49 @@
+name: Release
+
+# Publishes a GitHub Release whenever a version tag (e.g. v1.0.0) is pushed.
+# The release exposes two assets Foundry needs:
+#   - module.json  (with version + versioned download URL injected)
+#   - module.zip   (the installable package)
+# The manifest URL stays ".../releases/latest/download/module.json".
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Inject version and URLs into module.json
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          VERSION="${TAG#v}"
+          REPO="${GITHUB_REPOSITORY}"
+          tmp="$(mktemp)"
+          jq \
+            --arg version  "$VERSION" \
+            --arg manifest "https://github.com/$REPO/releases/latest/download/module.json" \
+            --arg download "https://github.com/$REPO/releases/download/$TAG/module.zip" \
+            '.version = $version | .manifest = $manifest | .download = $download' \
+            module.json > "$tmp"
+          mv "$tmp" module.json
+          echo "Released module.json:" && cat module.json
+
+      - name: Build module.zip
+        run: zip -r module.zip module.json README.md LICENSE scripts styles lang
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            module.json module.zip \
+            --title "${GITHUB_REF_NAME}" \
+            --generate-notes

@@ -1,0 +1,50 @@
+{
+  "CSA.contextMenu": "Assets kopieren…",
+
+  "CSA.dialog.title": "Szenen-Assets kopieren",
+  "CSA.dialog.scenes": "Szenen",
+  "CSA.dialog.allScenes": "Alle auswählen",
+  "CSA.dialog.assetTypes": "Asset-Typen",
+  "CSA.dialog.mode": "Modus",
+  "CSA.dialog.modeInplace": "Links der Originalszene aktualisieren",
+  "CSA.dialog.modeDuplicate": "Kopie der Szene erstellen (Original unverändert lassen)",
+  "CSA.dialog.target": "Zielordner",
+  "CSA.dialog.targetPlaceholder": "Zielordner auswählen…",
+  "CSA.dialog.browse": "Durchsuchen",
+  "CSA.dialog.run": "Kopieren",
+  "CSA.dialog.cancel": "Abbrechen",
+  "CSA.dialog.close": "Schließen",
+
+  "CSA.cat.background": "Hintergrund / Vordergrund / Nebel",
+  "CSA.cat.thumb": "Vorschaubild",
+  "CSA.cat.levels": "Ebenen (Scene Levels)",
+  "CSA.cat.tiles": "Kacheln",
+  "CSA.cat.tokens": "Tokens",
+  "CSA.cat.drawings": "Zeichnungen",
+  "CSA.cat.notes": "Notizen",
+  "CSA.cat.sounds": "Umgebungsgeräusche",
+  "CSA.cat.templates": "Schablonen",
+  "CSA.cat.regions": "Regionen",
+  "CSA.cat.other": "Sonstiges",
+
+  "CSA.progress.copying": "Szenen-Assets werden kopiert…",
+  "CSA.progress.applying": "Links werden aktualisiert…",
+  "CSA.progress.file": "Kopiere {i}/{total}: {name}",
+
+  "CSA.duplicateName": "{name} (kopierte Assets)",
+
+  "CSA.report.title": "Szenen-Assets kopieren — Bericht",
+  "CSA.report.summary": "{copied} kopiert, {skipped} wiederverwendet, {failed} fehlgeschlagen.",
+  "CSA.report.scenes": "Szenen",
+  "CSA.report.links": "Links aktualisiert",
+  "CSA.report.failures": "Konnte nicht kopiert werden",
+  "CSA.report.failuresHint": "Diese Links wurden unverändert gelassen (oft externe/Cloud-Assets, die durch CORS blockiert sind, oder fehlende Dateien).",
+
+  "CSA.restore.none": "Kein Backup für diese Szene gefunden — nichts wiederherzustellen.",
+  "CSA.restore.done": "Szenen-Links auf die vorherigen Werte zurückgesetzt.",
+
+  "CSA.error.gmOnly": "Nur eine Spielleitung kann Szenen-Assets kopieren.",
+  "CSA.error.noScenes": "Wähle mindestens eine Szene aus.",
+  "CSA.error.noCategories": "Wähle mindestens einen Asset-Typ aus.",
+  "CSA.error.noTarget": "Wähle einen Zielordner aus."
+}
